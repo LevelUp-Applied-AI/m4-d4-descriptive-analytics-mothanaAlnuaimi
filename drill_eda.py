@@ -62,7 +62,7 @@ def main():
     """Load data, compute summary, and generate all plots."""
     os.makedirs("output", exist_ok=True)
 
-    csv_path = sys.argv[1] if len(sys.argv) > 1 else "data.csv"
+    csv_path = sys.argv[1] if len(sys.argv) > 1 else "data/sample_sales.csv"
     df = pd.read_csv(csv_path)
 
     compute_summary(df)
